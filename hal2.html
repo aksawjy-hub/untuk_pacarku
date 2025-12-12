@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<title>Hal 2</title>
+<style>
+body { font-family:Poppins, sans-serif; background:#ffe4ef; text-align:center; padding:40px; transition: opacity 0.6s ease; }
+button { padding:12px 20px; margin:10px; border:none; border-radius:10px; background:#ff7aa2; color:white; font-size:18px; cursor:pointer; transition:0.3s; }
+
+
+#noBtn2.shrink { transform:scale(0.4); opacity:0.8; }
+
+@keyframes shake {
+0% { transform: translate(0,0) scale(0.4); }
+25% { transform: translate(-4px,2px) scale(0.4); }
+50% { transform: translate(4px,-2px) scale(0.4); }
+75% { transform: translate(-4px,-2px) scale(0.4); }
+100% { transform: translate(0,0) scale(0.4); }
+}
+#noBtn2.shake { animation: shake 0.25s ease-in-out 1; }
+
+@keyframes burst {
+0% { transform: scale(0.4); opacity:1; }
+100% { transform: scale(1.6); opacity:0; }
+}
+#noBtn2.burst { animation: burst 0.35s forwards; }
+</style>
+</head>
+<body>
+<img src="https://i.pinimg.com/originals/56/13/2a/56132a28615829b280e6d64b39867d4b.gif" width="140" style="margin-bottom:20px;" />
+<h2>Sebelum lanjut, jawab dulu</h2>
+<p>Kamu sayang aku nggak?</p>
+
+
+<button id="noBtn2">Nggak</button>
+<button onclick="go('hal3.html')">Sayang biasa</button>
+<button onclick="go('hal4.html')">Sayang bangettt</button>
+
+
+<script>
+function go(x){
+document.body.style.opacity = 0;
+setTimeout(()=>location.href=x,400);
+}
+
+
+const no2 = document.getElementById("noBtn2");
+no2.addEventListener("click", ()=>{
+no2.classList.add("shrink");
+setTimeout(()=> no2.classList.add("shake"), 200);
+setTimeout(()=> {
+no2.classList.add("burst");
+no2.style.pointerEvents = "none";
+}, 450);
+});
+</script>
+</body>
+</html>

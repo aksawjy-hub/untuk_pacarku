@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<title>Hal 4</title>
+
+<style>
+body {
+  font-family: Poppins, sans-serif;
+  background: #ffe4ef;
+  text-align: center;
+  padding: 40px;
+  min-height: 150vh;
+  position: relative;
+  overflow-x: hidden;
+  position: relative;
+  z-index: 1; 
+}
+
+.fall {
+  position: fixed;           
+  top: -150px;
+  animation: jatuh 6s linear infinite;
+  width: 180px;
+  pointer-events: none;
+  z-index: -1;             
+  filter: drop-shadow(0px 0px 3px rgba(0,0,0,0.2));
+  background: transparent !important;
+}
+
+.f1 { left: 2%; animation-delay: 0s; }
+.f2 { left: 15%; animation-delay: 1s; }
+.f3 { left: 35%; animation-delay: 2s; }
+.f4 { left: 50%; animation-delay: 1s; }
+.f5 { left: 70%; animation-delay: 0s; }
+.f6 { left: 85%; animation-delay: 2s; }
+
+@keyframes jatuh {
+  from { transform: translateY(-200px); opacity: 1; }
+  to   { transform: translateY(110vh); opacity: 1; }
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  gap: 60px;         
+  margin-top: 40px;
+  position: relative;
+  z-index: 10;
+}
+
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 35px; 
+  margin-top: 10px;
+  position: relative;
+  z-index: 10;
+}
+
+.frame {
+  width: 320px;      
+  border-radius: 22px;
+  transform: rotate(-3deg); 
+  box-shadow: 0px 6px 12px rgba(0,0,0,0.25);
+}
+
+.textbox {
+  width: 450px;
+  background: transparent;
+  padding: 20px;
+  border-radius: 25px;
+  text-align: justify;
+  line-height: 1.5;
+  z-index: 1;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .textbox {
+    width: 90%;
+  }
+}
+</style>
+</head>
+<body>
+
+<img src="https://media.tenor.com/ZhNxfL0GmoMAAAAi/mocha-bear-hearts.gif"
+     width="140" style="margin-bottom:20px; background:none;" />
+
+<h2>HAPPY BIRTHDAY SAYANGKUUU🤭💗</h2>
+
+<div class="container">
+
+<div class="wrap">
+    <img class="frame" src="a1.jfif">
+    <img class="frame" src="a2.jfif">
+    <img class="frame" src="a3.jfif">
+</div>
+
+<div class="textbox">
+    yeyyy pacarkuu sudahh 22 tahun xixi, pacarkuu sudahh dewasaa, lucuu, dan cantikk bangett.
+    Maaf yaa sayangg akuu cumaa bisa ngasih ini duluu hehhee, akuu pengen jadi yang pertama dari
+    segala umat manusia akwoakkwa. Semoga pacarku selalu sehat, semoga wishlist pacarku segera
+    terwujud ya hehe, semoga pacarku skripsinya lancar terus sampe semhas xixi, semoga pacarku ga malas kaowkka,
+    semoga pacarku ga marah marah tpi lebih serem kalo ga marah hehe, semoga pacarku selaluu
+    jadi pacarku, semoga pacarku selalu sayang akuu, semoga pacarku tidak susah disuruh (padal aku sendiri susah wkkwkw), semoga
+    pacarkuu duitnya tambah banyak biar bisa jajanin aku xixi, pacarkuu yang selaluu cantikk
+    sedunia, pacaarkuu yang paling gemesin bahkan ningning aja kalah gemes hwhw, akuu bangga
+    banget punya pacar sepinter dan secantikk ini ehehe, sayangkuu selalu jadi pacarku ya sayangg,
+    maaf ya kalo aku nyebelin, maaf juga kalo aku masih kekanak-kanakan, akuu cinta mati sama
+    kamuu bubb. Sayangkuu kalo ada apa apa cerita ke akuu ya sayangkuuu, sayangkuu jangan cerita di twitter hwhw aku ngerasa jadi orang asing
+    disini, aku masih kepo sampe sekarang hehe, ada yang masih belum kamu ceritain. Sayangkuuu ihh kamu tau ga sih, kamu bener bener bikin akuu
+    mabokk tiap hari sama kecantikkanmu ituu hwhw, sayangkuu kalo ada yanng deketin bilang aja kamu sudah beristri ya hehe, bisa bisanya aku sesayang ini
+    sama kamu hehe, akuu gapernah nyesel bisa ketemu dan secinta ini sama kamu hehe. sayangkuu jangan pernah merasa sendiri yaa cayangg, walaupun aku ngegame trus tu 
+    akuu selalu inget kamu kok xixi. I LOVE YOU SO MUCHHH , MY LOVE FOR ZAE NEVER DIEEE🥰😵😵🥰
+  </div>
+
+</div>
+
+<img src="f4.webp" class="fall f1">
+<img src="f2.webp" class="fall f2">
+<img src="f3.webp" class="fall f3">
+<img src="f1.webp" class="fall f4">
+<img src="f5.webp" class="fall f5">
+<img src="f6.webp" class="fall f6">
+
+<!-- Music -->
+<audio id="music" autoplay playsinline>
+  <source src="c:\Users\Windows\Desktop\web-program\Sempurna (Acoustic Version).mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  document.addEventListener("click", () => {
+    document.getElementById("music").play();
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<title>Hal 1</title>
+<style>
+body { font-family: Poppins, sans-serif; background:#ffe4ef; text-align:center; padding:40px; }
+button { padding:12px 20px; margin:10px; border:none; border-radius:10px; background:#ff7aa2; color:white; font-size:18px; cursor:pointer; }
+#noBtn { margin-left:10px; position:relative; }
+</style>
+</head>
+<body>
+<img src="https://i.pinimg.com/originals/6d/c3/3a/6dc33a2039fe8a7cd2f92dee2ad48148.gif" width="140" style="margin-bottom:20px;" />
+<h2>Penasaran nggak isinya apa?</h2>
+<button onclick="location.href='hal2.html'">Iya</button>
+<button id="noBtn">Nggak</button>
+<script>
+const btn = document.getElementById("noBtn");
+btn.addEventListener("mouseenter", ()=>{
+btn.style.position = "absolute";
+btn.style.left = Math.random()*300 + "px";
+btn.style.top = Math.random()*300 + "px";
+});("mouseover", ()=>{
+btn.style.left = Math.random()*300 + "px";
+btn.style.top = Math.random()*300 + "px";
+});
+</script>
+</body>
+</html>
